@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.velqora.ai",
+      "sha256_cert_fingerprints": [
+        "49:26:B7:04:FA:69:BD:4D:5F:A9:80:E3:F5:7F:00:3D:A6:BA:36:32:40:3C:94:EB:0B:C4:D6:EF:A3:78:21:C0"
+      ]
+    }
+  }
+]
